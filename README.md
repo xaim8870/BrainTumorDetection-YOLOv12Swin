@@ -1,21 +1,68 @@
-echo "# NeuroVision-YOLOv12Swin
-## Brain Tumor Detection using YOLOv12 + Swin Transformer
-This repository contains a modified YOLOv12 architecture with Swin Transformer backbone for accurate brain tumor detection.
+# 🧠 BrainTumorDetection-YOLOv12Swin
+### Advanced Brain Tumor Detection using YOLOv12 with Swin Transformer Backbone  
 
-### Features:
-- YOLOv12 for object detection
-- Swin Transformer backbone for improved feature representation
-- Custom training pipeline on BraTS Dataset
-- Detection, classification, and segmentation support
+![Sample Results](assets/sample_results.png)
 
-### Setup & Usage:
-1. Clone the repo
-2. Install dependencies from \`requirements.txt\`
-3. Run \`train.py\` for training
-4. Use \`detect.py\` for inference
+---
 
-### Dataset:
-Due to size constraints, datasets and weights are available on [Google Drive](#).
+## 📖 Overview
+This repository contains a **custom-modified YOLOv12 architecture** with a **Swin Transformer backbone** for **brain tumor detection** from MRI scans.  
+We combined YOLOv12's **anchor-free detection heads** with **Swin's hierarchical self-attention** to achieve **high accuracy and robust tumor localization**.
 
-### Results:
-Add sample results, metrics, and visualizations here." > README.md
+---
+
+## 🚀 Key Features
+- **Swin Transformer Backbone** for strong feature representation.
+- **YOLOv12-Style Neck** with *AreaAttention2D* & *R-ELAN* for efficient multi-scale fusion.
+- **Anchor-Free Detection Heads** for classification, bounding box regression, and objectness.
+- **Custom Training Pipeline** for brain tumor detection on MRI scans.
+- Supports **detection**, **segmentation**, and **classification** tasks.
+
+---
+
+## 📊 Results
+| Epoch       | Precision (P) | Recall (R) | F1 Score | mAP@50 | mAP@50-95 | Train Loss |
+|-------------|---------------|------------|----------|--------|-----------|------------|
+| 097/100      | 0.984         | 0.994      | 0.989    | 0.990  | 0.869     | 0.0555      |
+| 098/100      | 0.983         | 0.994      | 0.988    | 0.990  | 0.870     | 0.0567      |
+| 099/100      | 0.984         | 0.994      | 0.989    | 0.990  | 0.869     | 0.0542      |
+| 100/100      | 0.984         | 0.994      | 0.989    | 0.990  | 0.870     | 0.0553      |
+
+**Final Metrics**:  
+- **mAP@50**: 99.0%  
+- **mAP@50-95**: 87.0%  
+- **Precision**: 98.4%  
+- **Recall**: 99.4%  
+
+---
+
+## 🏗️ Model Architecture
+
+YOLOv12–Swin Hybrid (PyTorch)
+
+• **Swin Transformer backbone** (from timm) for strong hierarchical features.
+• **AreaAttention2D blocks** (regioned self-attention) injected into the neck.
+• **R-ELAN-style residual efficient layer** aggregation for **fast multi-scale fusion**.
+• Decoupled, anchor-free **YOLOv12-style detection heads** (cls/reg/obj branches).
+• Modular design for custom datasets & flexible backbones.
+
+
+**Trainable Parameters**: ~41M  
+
+---
+
+## ⚡ Quick Start
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/YourUsername/BrainTumorDetection-YOLOv12Swin.git
+cd BrainTumorDetection-YOLOv12Swin
+```
+
+### 📜 License
+
+This project is licensed under the MIT License.
+
+### 🤝 Contributors
+
+**Usama Jabar** – Lead Developer, Model Architect
