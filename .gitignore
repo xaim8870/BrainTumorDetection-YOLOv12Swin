@@ -1,0 +1,14 @@
+echo "__pycache__/
+*.pt
+*.pth
+*.weights
+*.zip
+*.rar
+*.tar
+*.gz
+data/
+datasets/
+venv/
+*.log
+*.DS_Store
+" > .gitignore
