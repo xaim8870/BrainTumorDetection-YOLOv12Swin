@@ -402,7 +402,7 @@ If you use this project in research, please cite:
 
 - **Issues**: [GitHub Issues](https://github.com/xaim8870/BrainTumorDetection-YOLOv12Swin/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/xaim8870/BrainTumorDetection-YOLOv12Swin/discussions)
-- **Email**: xaim8870@gmail.com
+- **Email**: usamajabar.2@gmail.com
 
 ---
 
